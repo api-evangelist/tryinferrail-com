@@ -64,5 +64,108 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-InferRail is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://tryinferrail.com
+InferRail provides external evidence for AI agents, offering structured web page and document extraction with clear per‑result pricing. Their platform enables agents to access public web pages, PDFs, and other data sources, delivering results as structured JSON. Pricing starts at $0.002 per delivered page, with API keys and prepaid credits available. The service includes tools for web‑read, cost estimation, and integration guides, targeting developers and enterprises seeking reliable external information for AI applications.
+
+**Areas:** Company · AI · DataExtraction · WebRead · Pricing
+
+## InferRail on APIs.io
+
+Everything profiled for InferRail is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tryinferrail-com/](https://apis.io/providers/tryinferrail-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Inferrail API](https://apis.io/apis/tryinferrail-com/inferrail-api/) — API providing web page to markdown conversion, domain checks, vulnerability checks, and other data extraction tools.
+- [Inferrail: web page to markdown and checks for agents Api API](https://apis.io/apis/tryinferrail-com/inferrail-web-page-to-markdown-and-checks-for-agents-api-api/) — Pay-per-call tools for agents, charged only on delivery. Inferrail Web Read: public web pages as clean markdown (URL to markdown), $0.002 per delivered…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [InferRail API Rules](https://apis.io/rules/tryinferrail-com/tryinferrail-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [InferRail Authentication](https://apis.io/security/tryinferrail-com/tryinferrail-com-authentication/)
+- [InferRail Domain Security](https://apis.io/security/tryinferrail-com/tryinferrail-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [InferRail Plans Pricing](https://apis.io/plans/tryinferrail-com/tryinferrail-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tryinferrail.com)
+- [Documentation](https://github.com/domondi1/inferrail/blob/main/docs/privacy/usage-ping.md)
+- [API reference](https://tryinferrail.com/developers/)
+- [Pricing](https://tryinferrail.com/pricing/)
+- [Changelog](https://github.com/domondi1/inferrail/releases/download/web-read-desktop-v0.6.1/inferrail-web-read-0.6.1.mcpb)
+
+## API Evangelist rating
+
+**Kin Score 37.1** — thin · rubric 0.30.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 28.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 31.5 |
+
+**Agent readiness 18.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tryinferrail-com/](https://apis.io/providers/tryinferrail-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for InferRail: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tryinferrail-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
